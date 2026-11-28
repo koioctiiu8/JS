@@ -6,7 +6,10 @@ window.onload = function() {
   defaultText = imageDiv.textContent;
 };
 
-
+function upDate(previewPic) {
+  console.log("upDate function called");
+  console.log("Preview image alt:", previewPic.alt);
+  console.log("Preview image src:", previewPic.src);
 
   const imageDiv = document.getElementById("image");
   if (!imageDiv) {
@@ -17,7 +20,8 @@ window.onload = function() {
   imageDiv.style.backgroundImage = `url('${previewPic.src}')`;
   imageDiv.textContent = previewPic.alt;
 
-
+  console.log("Updated div background-image to:", imageDiv.style.backgroundImage);
+  console.log("Updated div textContent to:", imageDiv.textContent);
 }
 
 function showCaption(container) {
